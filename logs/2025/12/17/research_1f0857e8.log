@@ -1,0 +1,123 @@
+===============================================
+           AI RESEARCH SESSION LOG
+===============================================
+Author Name        : AI Research Agent
+Project Name       : AI Research Agent
+Project Description: Automated web research and summarization system
+Log Session ID     : 1f0857e8
+Date Created       : 2025-12-17 21:17:03
+===============================================
+RESEARCH PARAMETERS:
+-----------------------------------------------
+Query              : Deep Neural Networks
+Number of Sources  : 4
+Language           : en
+===============================================
+
+2025-12-17 21:17:03 - INFO - ================================================================================
+2025-12-17 21:17:03 - INFO - RESEARCH SESSION STARTED
+2025-12-17 21:17:03 - INFO - ================================================================================
+2025-12-17 21:17:03 - INFO - Session ID: 1f0857e8
+2025-12-17 21:17:03 - INFO - Query: Deep Neural Networks
+2025-12-17 21:17:03 - INFO - ================================================================================
+2025-12-17 21:17:03 - INFO - 
+2025-12-17 21:17:03 - INFO - 
+2025-12-17 21:17:03 - INFO - ================================================================================
+2025-12-17 21:17:03 - INFO - AGENT EXECUTION STARTED
+2025-12-17 21:17:03 - INFO - ================================================================================
+2025-12-17 21:17:04 - INFO - 🔍 Searching web for: Deep Neural Networks (language: en)
+2025-12-17 21:17:04 - INFO - Found 7 URLs from search
+2025-12-17 21:17:04 - INFO -   1. https://www.sciencedirect.com/topics/computer-science/deep-neural-network
+2025-12-17 21:17:04 - INFO -   2. https://en.wikipedia.org/wiki/Deep_learning
+2025-12-17 21:17:04 - INFO -   3. https://medium.com/@zemim/deep-neural-network-dnn-explained-0f7311a0e869
+2025-12-17 21:17:04 - INFO -   4. https://www.datacamp.com/tutorial/introduction-to-deep-neural-networks
+2025-12-17 21:17:04 - INFO -   5. https://www.ibm.com/think/topics/deep-learning
+2025-12-17 21:17:04 - INFO -   6. https://www.geeksforgeeks.org/deep-learning/introduction-deep-learning/
+2025-12-17 21:17:04 - INFO -   7. https://www.bmc.com/blogs/deep-neural-network/
+2025-12-17 21:17:05 - INFO - 📄 Attempting to scrape: https://www.sciencedirect.com/topics/computer-science/deep-neural-network
+2025-12-17 21:17:05 - WARNING - Failed to scrape: https://www.sciencedirect.com/topics/computer-science/deep-neural-network
+2025-12-17 21:17:06 - INFO - 📄 Attempting to scrape: https://en.wikipedia.org/wiki/Deep_learning
+2025-12-17 21:17:07 - INFO - Successfully scraped 3000 characters from https://en.wikipedia.org/wiki/Deep_learning
+2025-12-17 21:17:07 - INFO - Generating summary with LLM...
+2025-12-17 21:17:09 - INFO - Summary #1 generated successfully
+2025-12-17 21:17:09 - INFO - Summary preview: - Deep learning focuses on using multilayered neural networks for tasks like classification, regression, and representation learning
+- Inspired by biological neuroscience, deep learning involves stack...
+2025-12-17 21:17:10 - INFO - 📄 Attempting to scrape: https://medium.com/@zemim/deep-neural-network-dnn-explained-0f7311a0e869
+2025-12-17 21:17:10 - WARNING - Failed to scrape: https://medium.com/@zemim/deep-neural-network-dnn-explained-0f7311a0e869
+2025-12-17 21:17:11 - INFO - 📄 Attempting to scrape: https://www.datacamp.com/tutorial/introduction-to-deep-neural-networks
+2025-12-17 21:17:11 - WARNING - Failed to scrape: https://www.datacamp.com/tutorial/introduction-to-deep-neural-networks
+2025-12-17 21:17:12 - INFO - 📄 Attempting to scrape: https://www.ibm.com/think/topics/deep-learning
+2025-12-17 21:17:12 - INFO - Successfully scraped 3000 characters from https://www.ibm.com/think/topics/deep-learning
+2025-12-17 21:17:12 - INFO - Generating summary with LLM...
+2025-12-17 21:17:14 - INFO - Summary #2 generated successfully
+2025-12-17 21:17:14 - INFO - Summary preview: - Deep learning is a subset of machine learning driven by neural networks inspired by the human brain
+- Deep learning models power various AI applications such as computer vision, generative AI, self-...
+2025-12-17 21:17:15 - INFO - 📄 Attempting to scrape: https://www.geeksforgeeks.org/deep-learning/introduction-deep-learning/
+2025-12-17 21:17:15 - INFO - Successfully scraped 2066 characters from https://www.geeksforgeeks.org/deep-learning/introduction-deep-learning/
+2025-12-17 21:17:15 - INFO - Generating summary with LLM...
+2025-12-17 21:17:16 - INFO - Summary #3 generated successfully
+2025-12-17 21:17:16 - INFO - Summary preview: - Deep learning is transforming the way machines understand and interact with complex data
+- Neural networks mimic the human brain and enable computers to uncover patterns from vast amounts of unstruc...
+2025-12-17 21:17:17 - INFO - 📄 Attempting to scrape: https://www.bmc.com/blogs/deep-neural-network/
+2025-12-17 21:17:18 - INFO - Successfully scraped 3000 characters from https://www.bmc.com/blogs/deep-neural-network/
+2025-12-17 21:17:18 - INFO - Generating summary with LLM...
+2025-12-17 21:17:19 - INFO - Summary #4 generated successfully
+2025-12-17 21:17:19 - INFO - Summary preview: - Deep neural networks increase accuracy in machine learning models
+- They process data in complex ways using sophisticated math modeling
+- Deep nets are an evolution of machine learning and artificia...
+2025-12-17 21:17:21 - INFO - Generating final summary from 4 collected summaries
+2025-12-17 21:17:21 - INFO - 🤖 Invoking LLM for final summary reduction...
+2025-12-17 21:17:23 - INFO - Final summary generated successfully
+2025-12-17 21:17:23 - INFO - Final summary length: 1229 characters
+2025-12-17 21:17:25 - INFO - 
+2025-12-17 21:17:25 - INFO - ✅ Agent execution completed with 9 intermediate steps
+2025-12-17 21:17:25 - INFO - ✅ Collected 4 summaries
+2025-12-17 21:17:30 - INFO - 
+2025-12-17 21:17:30 - INFO - ================================================================================
+2025-12-17 21:17:30 - INFO - RESEARCH SESSION COMPLETED
+2025-12-17 21:17:30 - INFO - ================================================================================
+
+
+===============================================
+        RESEARCH SESSION STATISTICS
+===============================================
+
+âœ… SESSION COMPLETED SUCCESSFULLY
+
+EXECUTION METRICS:
+-----------------------------------------------
+Total Agent Steps  : 9
+Search Calls       : 1
+Scrape Attempts    : 7
+Failed Scrapes     : 3
+Summaries Generated: 4
+
+TOKEN USAGE:
+-----------------------------------------------
+Input Tokens       : 18336
+Output Tokens      : 2381
+Total Tokens       : 20717
+
+TIMING INFORMATION:
+-----------------------------------------------
+Start Time         : 2025-12-17 21:17:03
+End Time           : 2025-12-17 21:17:30
+Duration           : 27.28 seconds
+
+FINAL SUMMARY:
+-----------------------------------------------
+- Deep learning is a subset of machine learning that uses multi-layered neural networks inspired by the human brain
+- Deep learning models have revolutionized AI applications such as computer vision, generative AI, self-driving cars, and robotics
+- These models use interconnected layers of neurons to optimize outputs and are trained through supervised learning on labeled data for regression and classification tasks
+- Deep neural networks consist of interconnected nodes that process input data through multiple layers to transform data into progressively more abstract representations
+- Modern deep learning architectures like convolutional neural networks and transformers have been applied to various fields and have produced results comparable to or surpassing human expert performance
+- Deep learning has applications in computer vision, natural language processing, and reinforcement learning
+- Examples of deep learning applications include lung cancer detection, image classification, sentiment analysis, and text generation
+- Deep neural networks are universal approximators, capable of reproducing any function and have increased accuracy in machine learning models through complex data processing and math modeling.
+
+===============================================
+Log File Path      : logs/2025/12/17/research_1f0857e8.log
+Session ID         : 1f0857e8
+===============================================
+           RESEARCH SESSION LOG END
+===============================================

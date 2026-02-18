@@ -1,0 +1,122 @@
+===============================================
+           AI RESEARCH SESSION LOG
+===============================================
+Author Name        : AI Research Agent
+Project Name       : AI Research Agent
+Project Description: Automated web research and summarization system
+Log Session ID     : a9db64c9
+Date Created       : 2025-12-17 21:11:56
+===============================================
+RESEARCH PARAMETERS:
+-----------------------------------------------
+Query              : MHK Tech INC
+Number of Sources  : 4
+Language           : en
+===============================================
+
+2025-12-17 21:11:56 - INFO - ================================================================================
+2025-12-17 21:11:56 - INFO - RESEARCH SESSION STARTED
+2025-12-17 21:11:56 - INFO - ================================================================================
+2025-12-17 21:11:56 - INFO - Session ID: a9db64c9
+2025-12-17 21:11:56 - INFO - Query: MHK Tech INC
+2025-12-17 21:11:56 - INFO - ================================================================================
+2025-12-17 21:11:56 - INFO - 
+2025-12-17 21:11:56 - INFO - 
+2025-12-17 21:11:56 - INFO - ================================================================================
+2025-12-17 21:11:56 - INFO - AGENT EXECUTION STARTED
+2025-12-17 21:11:56 - INFO - ================================================================================
+2025-12-17 21:11:57 - INFO - 🔍 Searching web for: MHK Tech INC (language: en)
+2025-12-17 21:11:58 - INFO - Found 5 URLs from search
+2025-12-17 21:11:58 - INFO -   1. https://www.mhktechinc.com/
+2025-12-17 21:11:58 - INFO -   2. https://www.linkedin.com/company/mhktechinc
+2025-12-17 21:11:58 - INFO -   3. https://www.ambitionbox.com/overview/mhk-technologies-overview
+2025-12-17 21:11:58 - INFO -   4. https://www.jari.com/business-directory/mhk-technologies-inc/
+2025-12-17 21:11:58 - INFO -   5. https://www.linkedin.com/jobs/mhk-tech-inc-jobs-worldwide
+2025-12-17 21:12:00 - INFO - 📄 Attempting to scrape: https://www.mhktechinc.com/
+2025-12-17 21:12:04 - WARNING - Failed to scrape: https://www.mhktechinc.com/
+2025-12-17 21:12:06 - INFO - 📄 Attempting to scrape: https://www.linkedin.com/company/mhktechinc
+2025-12-17 21:12:07 - INFO - Successfully scraped 2061 characters from https://www.linkedin.com/company/mhktechinc
+2025-12-17 21:12:07 - INFO - Generating summary with LLM...
+2025-12-17 21:12:08 - INFO - Summary #1 generated successfully
+2025-12-17 21:12:08 - INFO - Summary preview: - MHK TECH INC delivers enterprise cloud solutions globally and has industry first solutions that can be customized to client needs
+- They provide tailored software-based solutions for application dev...
+2025-12-17 21:12:09 - INFO - 📄 Attempting to scrape: https://www.ambitionbox.com/overview/mhk-technologies-overview
+2025-12-17 21:12:09 - INFO - Successfully scraped 118 characters from https://www.ambitionbox.com/overview/mhk-technologies-overview
+2025-12-17 21:12:09 - INFO - Generating summary with LLM...
+2025-12-17 21:12:11 - INFO - Summary #2 generated successfully
+2025-12-17 21:12:11 - INFO - Summary preview: - Website was made in India
+- Trademarks belong to their respective owners
+- All rights reserved
+- © 2025 Info Edge (India) Ltd....
+2025-12-17 21:12:12 - INFO - 📄 Attempting to scrape: https://www.jari.com/business-directory/mhk-technologies-inc/
+2025-12-17 21:12:15 - INFO - Successfully scraped 1567 characters from https://www.jari.com/business-directory/mhk-technologies-inc/
+2025-12-17 21:12:15 - INFO - Generating summary with LLM...
+2025-12-17 21:12:17 - INFO - Summary #3 generated successfully
+2025-12-17 21:12:17 - INFO - Summary preview: - MHK Technologies, Inc. is a Premium Power Distributor and Installer
+- Founded in January 2009, offering reliable, efficient, and affordable solutions
+- Woman-owned small business with an innovative ...
+2025-12-17 21:12:19 - INFO - 📄 Attempting to scrape: https://www.linkedin.com/jobs/mhk-tech-inc-jobs-worldwide
+2025-12-17 21:12:19 - INFO - Successfully scraped 678 characters from https://www.linkedin.com/jobs/mhk-tech-inc-jobs-worldwide
+2025-12-17 21:12:19 - INFO - Generating summary with LLM...
+2025-12-17 21:12:20 - INFO - Summary #4 generated successfully
+2025-12-17 21:12:20 - INFO - Summary preview: - Receive notifications for new Mhk Tech Inc jobs worldwide
+- Agree to LinkedIn's User Agreement, Privacy Policy, and Cookie Policy
+- Stay updated on job alerts with the LinkedIn app for Windows...
+2025-12-17 21:12:21 - INFO - Generating final summary from 4 collected summaries
+2025-12-17 21:12:21 - INFO - 🤖 Invoking LLM for final summary reduction...
+2025-12-17 21:12:23 - INFO - Final summary generated successfully
+2025-12-17 21:12:23 - INFO - Final summary length: 1146 characters
+2025-12-17 21:12:25 - INFO - 
+2025-12-17 21:12:25 - INFO - ✅ Agent execution completed with 7 intermediate steps
+2025-12-17 21:12:25 - INFO - ✅ Collected 4 summaries
+2025-12-17 21:12:26 - INFO - 
+2025-12-17 21:12:26 - INFO - ================================================================================
+2025-12-17 21:12:26 - INFO - RESEARCH SESSION COMPLETED
+2025-12-17 21:12:26 - INFO - ================================================================================
+
+
+===============================================
+        RESEARCH SESSION STATISTICS
+===============================================
+
+âœ… SESSION COMPLETED SUCCESSFULLY
+
+EXECUTION METRICS:
+-----------------------------------------------
+Total Agent Steps  : 7
+Search Calls       : 1
+Scrape Attempts    : 5
+Failed Scrapes     : 1
+Summaries Generated: 4
+
+TOKEN USAGE:
+-----------------------------------------------
+Input Tokens       : 10646
+Output Tokens      : 1682
+Total Tokens       : 12328
+
+TIMING INFORMATION:
+-----------------------------------------------
+Start Time         : 2025-12-17 21:11:56
+End Time           : 2025-12-17 21:12:26
+Duration           : 30.56 seconds
+
+FINAL SUMMARY:
+-----------------------------------------------
+FINAL COMPREHENSIVE SUMMARY from 4 sources:
+
+- MHK TECH INC is a global provider of enterprise cloud solutions, offering industry-first customized solutions for clients' needs
+- They deliver tailored software-based solutions for application development and internet fame strategies, developed by top-level IT teams
+- Services include product-based, consultancy, and assistance in growing company core values
+- They commit to responding to inquiries within a few hours to a maximum of 24 hours
+- The company also operates as a Premium Power Distributor and Installer, with a focus on providing reliable, efficient, and affordable solutions for power demands
+- Founded in January 2009, they offer total turn-key solutions with UPS or Generator options, working closely with American Switch Company (ASCO) and partnering with start-ups like Blue Star Power Systems Inc.
+- Staff and consultants have a combined 80 years of experience in the Data Center Market-place, specializing in installing and maintaining power systems for various facilities
+- Users can receive job notifications worldwide from MHK TECH INC through LinkedIn, staying updated on job alerts with the LinkedIn app for Windows.
+
+===============================================
+Log File Path      : logs/2025/12/17/research_a9db64c9.log
+Session ID         : a9db64c9
+===============================================
+           RESEARCH SESSION LOG END
+===============================================

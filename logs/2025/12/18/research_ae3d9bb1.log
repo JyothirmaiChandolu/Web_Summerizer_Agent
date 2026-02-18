@@ -1,0 +1,122 @@
+===============================================
+           AI RESEARCH SESSION LOG
+===============================================
+Author Name        : AI Research Agent
+Project Name       : AI Research Agent
+Project Description: Automated web research and summarization system
+Log Session ID     : ae3d9bb1
+Date Created       : 2025-12-18 19:26:00
+===============================================
+RESEARCH PARAMETERS:
+-----------------------------------------------
+Query              : MHK software private limited
+Number of Sources  : 4
+Language           : en
+===============================================
+
+2025-12-18 19:26:00 - INFO - ================================================================================
+2025-12-18 19:26:00 - INFO - RESEARCH SESSION STARTED
+2025-12-18 19:26:00 - INFO - ================================================================================
+2025-12-18 19:26:00 - INFO - Session ID: ae3d9bb1
+2025-12-18 19:26:00 - INFO - Query: MHK software private limited
+2025-12-18 19:26:00 - INFO - ================================================================================
+2025-12-18 19:26:00 - INFO - 
+2025-12-18 19:26:00 - INFO - 
+2025-12-18 19:26:00 - INFO - ================================================================================
+2025-12-18 19:26:00 - INFO - AGENT EXECUTION STARTED
+2025-12-18 19:26:00 - INFO - ================================================================================
+2025-12-18 19:26:00 - INFO - 🔍 Searching web for: MHK software private limited (language: en)
+2025-12-18 19:26:03 - INFO - Found 8 URLs from search
+2025-12-18 19:26:03 - INFO -   1. https://www.mhksoftware.com/
+2025-12-18 19:26:03 - INFO -   2. https://mhk.com/
+2025-12-18 19:26:03 - INFO -   3. https://www.linkedin.com/company/mhktechinc
+2025-12-18 19:26:03 - INFO -   4. https://www.neusourcestartup.com/companies/mhk-software-private-limited
+2025-12-18 19:26:03 - INFO -   5. https://tracxn.com/d/legal-entities/india/mhk-software-private-limited/__VJNtnYRepI5IOL623ql22ceOJpPcSgh6ClO-sxBV3jo
+2025-12-18 19:26:03 - INFO -   6. https://www.thecompanycheck.com/company/mhk-software-private-limited/U72900TG2022PTC163621
+2025-12-18 19:26:03 - INFO -   7. https://www.instafinancials.com/company/mhk-software-private-limited-U72900TG2022PTC163621
+2025-12-18 19:26:03 - INFO -   8. https://www.tofler.in/mhk-software-private-limited/company/U72900TG2022PTC163621
+2025-12-18 19:26:04 - INFO - 📄 Attempting to scrape: https://www.mhksoftware.com/
+2025-12-18 19:26:05 - INFO - Successfully scraped 2319 characters from https://www.mhksoftware.com/
+2025-12-18 19:26:05 - INFO - Generating summary with LLM...
+2025-12-18 19:26:07 - INFO - Summary #1 generated successfully
+2025-12-18 19:26:07 - INFO - Summary preview: - MHK Software provides simple, cost-effective solutions for small businesses to sell, market, and engage customers online
+- Focus on helping local businesses in Manhattan and surrounding areas grow
+-...
+2025-12-18 19:26:08 - INFO - 📄 Attempting to scrape: https://mhk.com/
+2025-12-18 19:26:09 - WARNING - Failed to scrape: https://mhk.com/
+2025-12-18 19:26:09 - INFO - 📄 Attempting to scrape: https://www.linkedin.com/company/mhktechinc
+2025-12-18 19:26:10 - INFO - Successfully scraped 2061 characters from https://www.linkedin.com/company/mhktechinc
+2025-12-18 19:26:10 - INFO - Generating summary with LLM...
+2025-12-18 19:26:12 - INFO - Summary #2 generated successfully
+2025-12-18 19:26:12 - INFO - Summary preview: - MHK TECH INC delivers enterprise cloud solutions globally
+- Offers industry first solutions tailored to client needs
+- Provides software-based needs, application development, and internet fame strat...
+2025-12-18 19:26:13 - INFO - 📄 Attempting to scrape: https://www.neusourcestartup.com/companies/mhk-software-private-limited
+2025-12-18 19:26:13 - INFO - Successfully scraped 1376 characters from https://www.neusourcestartup.com/companies/mhk-software-private-limited
+2025-12-18 19:26:13 - INFO - Generating summary with LLM...
+2025-12-18 19:26:14 - INFO - Summary #3 generated successfully
+2025-12-18 19:26:14 - INFO - Summary preview: - MHK SOFTWARE PRIVATE LIMITED is a non-government entity registered under the Companies Act
+- Established on 14-Jun-2022 with CIN U72900TG2022PTC163621
+- Focuses on Business Services in alignment wit...
+2025-12-18 19:26:15 - INFO - 📄 Attempting to scrape: https://tracxn.com/d/legal-entities/india/mhk-software-private-limited/__VJNtnYRepI5IOL623ql22ceOJpPcSgh6ClO-sxBV3jo
+2025-12-18 19:26:16 - INFO - Successfully scraped 1060 characters from https://tracxn.com/d/legal-entities/india/mhk-software-private-limited/__VJNtnYRepI5IOL623ql22ceOJpPcSgh6ClO-sxBV3jo
+2025-12-18 19:26:16 - INFO - Generating summary with LLM...
+2025-12-18 19:26:18 - INFO - Summary #4 generated successfully
+2025-12-18 19:26:18 - INFO - Summary preview: - MHK SOFTWARE PRIVATE LIMITED is a Private Limited Company incorporated in India on Jun 14, 2022
+- Registered address at 401/A, 4TH FLOOR, WEST WING SVSS NIVAS CZECH COLONY, Hyderabad, Telangana, Ind...
+2025-12-18 19:26:19 - INFO - Generating final summary from 4 collected summaries
+2025-12-18 19:26:19 - INFO - 🤖 Invoking LLM for final summary reduction...
+2025-12-18 19:26:23 - INFO - Final summary generated successfully
+2025-12-18 19:26:23 - INFO - Final summary length: 1534 characters
+2025-12-18 19:26:25 - INFO - 
+2025-12-18 19:26:25 - INFO - ✅ Agent execution completed with 7 intermediate steps
+2025-12-18 19:26:25 - INFO - ✅ Collected 4 summaries
+2025-12-18 19:26:26 - INFO - 
+2025-12-18 19:26:26 - INFO - ================================================================================
+2025-12-18 19:26:26 - INFO - RESEARCH SESSION COMPLETED
+2025-12-18 19:26:26 - INFO - ================================================================================
+
+
+===============================================
+        RESEARCH SESSION STATISTICS
+===============================================
+
+âœ… SESSION COMPLETED SUCCESSFULLY
+
+EXECUTION METRICS:
+-----------------------------------------------
+Total Agent Steps  : 7
+Search Calls       : 1
+Scrape Attempts    : 5
+Failed Scrapes     : 1
+Summaries Generated: 4
+
+TOKEN USAGE:
+-----------------------------------------------
+Input Tokens       : 12990
+Output Tokens      : 2502
+Total Tokens       : 15492
+
+TIMING INFORMATION:
+-----------------------------------------------
+Start Time         : 2025-12-18 19:26:00
+End Time           : 2025-12-18 19:26:26
+Duration           : 26.75 seconds
+
+FINAL SUMMARY:
+-----------------------------------------------
+- MHK Software is a full-service IT consulting firm that provides cost-effective solutions for small businesses to sell, market, and engage customers online, with a focus on helping local businesses in Manhattan and surrounding areas grow.
+- They offer IT consulting, application development, website design, ecommerce solutions, web hosting, Microsoft Azure and Amazon Web Services assistance, and IT security services.
+- MHK Tech Inc delivers enterprise cloud solutions globally, tailoring industry-first solutions to client needs and offering software-based needs, application development, and internet fame strategies.
+- They develop custom applications for business growth and financial planning, focusing on company core values and employee dedication to work ethics.
+- MHK Software Private Limited is a non-government entity registered under the Companies Act in India, emphasizing regulatory compliance, financial discipline, and sustainable growth.
+- With a corporate identification number (CIN) of U72900TG2022PTC163621, they aim to establish a strong presence in the 72900 sector, with authorized share capital of ₹1,000,000 and fully paid-up capital of ₹100,000.
+- Headquartered in RoC-Hyderabad, Telangana, MHK Software Private Limited generated revenue of Rs. 4.75Cr for the financial year ending on Mar 31, 2024, and operates within the industry classification of Other Computer Related Activities.
+- For the latest updates, verification can be done on the official MCA portal or by consulting authorized professionals.
+
+===============================================
+Log File Path      : logs/2025/12/18/research_ae3d9bb1.log
+Session ID         : ae3d9bb1
+===============================================
+           RESEARCH SESSION LOG END
+===============================================

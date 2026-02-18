@@ -1,0 +1,15 @@
+{
+  "session_id": "c2a0b6e3",
+  "start_time": "2026-02-18T15:46:11.215378",
+  "end_time": "2026-02-18T15:46:45.992565",
+  "duration_seconds": 34.777187,
+  "agent_steps": 6,
+  "search_calls": 1,
+  "scrape_calls": 4,
+  "failed_scrapes": 0,
+  "summaries_generated": 4,
+  "input_tokens": 10068,
+  "output_tokens": 1724,
+  "total_tokens": 11792,
+  "error": null
+}

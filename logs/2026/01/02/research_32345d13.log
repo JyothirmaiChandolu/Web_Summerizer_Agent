@@ -1,0 +1,116 @@
+===============================================
+           AI RESEARCH SESSION LOG
+===============================================
+Author Name        : AI Research Agent
+Project Name       : AI Research Agent
+Project Description: Automated web research and summarization system
+Log Session ID     : 32345d13
+Date Created       : 2026-01-02 17:13:45
+===============================================
+RESEARCH PARAMETERS:
+-----------------------------------------------
+Query              : How to learn Ai in 15 days
+Number of Sources  : 3
+Language           : en
+===============================================
+
+2026-01-02 17:13:45 - INFO - ================================================================================
+2026-01-02 17:13:45 - INFO - RESEARCH SESSION STARTED
+2026-01-02 17:13:45 - INFO - ================================================================================
+2026-01-02 17:13:45 - INFO - Session ID: 32345d13
+2026-01-02 17:13:45 - INFO - Query: How to learn Ai in 15 days
+2026-01-02 17:13:45 - INFO - ================================================================================
+2026-01-02 17:13:45 - INFO - 
+2026-01-02 17:13:45 - INFO - 
+2026-01-02 17:13:45 - INFO - ================================================================================
+2026-01-02 17:13:45 - INFO - AGENT EXECUTION STARTED
+2026-01-02 17:13:45 - INFO - ================================================================================
+2026-01-02 17:13:46 - INFO - 🔍 Searching web for: How to learn AI in 15 days (language: en)
+2026-01-02 17:13:47 - INFO - Found 5 URLs from search
+2026-01-02 17:13:47 - INFO -   1. https://www.100school.com/atomic-challenges/14daysofai
+2026-01-02 17:13:47 - INFO -   2. https://www.linkedin.com/learning/everyday-ai-15-practical-skills-to-build-confidence-with-ai/15-daily-challenges
+2026-01-02 17:13:47 - INFO -   3. https://www.quora.com/What-are-the-top-7-ways-to-learn-artificial-intelligence-in-just-15-days
+2026-01-02 17:13:47 - INFO -   4. https://www.reddit.com/r/learnmachinelearning/comments/1lf7pp0/i_curated_a_list_of_77_ai_and_airelated_courses/
+2026-01-02 17:13:47 - INFO -   5. https://medium.com/@jessicamleee/a-guide-to-learning-artificial-intelligence-in-two-weeks-1057882ccb1c
+2026-01-02 17:13:48 - INFO - 📄 Attempting to scrape: https://www.100school.com/atomic-challenges/14daysofai
+2026-01-02 17:13:50 - INFO - Successfully scraped 818 characters from https://www.100school.com/atomic-challenges/14daysofai
+2026-01-02 17:13:50 - INFO - Generating summary with LLM...
+2026-01-02 17:13:52 - INFO - Summary #1 generated successfully
+2026-01-02 17:13:52 - INFO - Summary preview: - 30 minute bitesized lessons delivered daily for AI journey
+- Learn skills quickly from guided lessons
+- Alumni stories showcase how AI is a life changing skill
+- Three easy steps to follow each day
+...
+2026-01-02 17:13:54 - INFO - 📄 Attempting to scrape: https://www.linkedin.com/learning/everyday-ai-15-practical-skills-to-build-confidence-with-ai/15-daily-challenges
+2026-01-02 17:13:56 - INFO - Successfully scraped 1100 characters from https://www.linkedin.com/learning/everyday-ai-15-practical-skills-to-build-confidence-with-ai/15-daily-challenges
+2026-01-02 17:13:56 - INFO - Generating summary with LLM...
+2026-01-02 17:13:59 - INFO - Summary #2 generated successfully
+2026-01-02 17:13:59 - INFO - Summary preview: - Kesha Williams is conducting a 15-day AI Challenge for beginners
+- No coding or complexity involved, just practical skills applied to real tasks
+- Each day includes a short lesson, hands-on activity...
+2026-01-02 17:14:00 - INFO - 📄 Attempting to scrape: https://www.quora.com/What-are-the-top-7-ways-to-learn-artificial-intelligence-in-just-15-days
+2026-01-02 17:14:00 - WARNING - Failed to scrape: https://www.quora.com/What-are-the-top-7-ways-to-learn-artificial-intelligence-in-just-15-days
+2026-01-02 17:14:02 - INFO - 📄 Attempting to scrape: https://www.reddit.com/r/learnmachinelearning/comments/1lf7pp0/i_curated_a_list_of_77_ai_and_airelated_courses/
+2026-01-02 17:14:05 - INFO - Successfully scraped 113 characters from https://www.reddit.com/r/learnmachinelearning/comments/1lf7pp0/i_curated_a_list_of_77_ai_and_airelated_courses/
+2026-01-02 17:14:05 - INFO - Generating summary with LLM...
+2026-01-02 17:14:08 - INFO - Summary #3 generated successfully
+2026-01-02 17:14:08 - INFO - Summary preview: - Create an account to connect with various communities
+- Users can view, post, and comment within the community...
+2026-01-02 17:14:08 - INFO - Generating final summary from 3 collected summaries
+2026-01-02 17:14:08 - INFO - 🤖 Invoking LLM for final summary reduction...
+2026-01-02 17:14:10 - INFO - Final summary generated successfully
+2026-01-02 17:14:10 - INFO - Final summary length: 866 characters
+2026-01-02 17:14:12 - INFO - 
+2026-01-02 17:14:12 - INFO - ✅ Agent execution completed with 6 intermediate steps
+2026-01-02 17:14:12 - INFO - ✅ Collected 3 summaries
+2026-01-02 17:14:17 - INFO - 
+2026-01-02 17:14:17 - INFO - ================================================================================
+2026-01-02 17:14:17 - INFO - RESEARCH SESSION COMPLETED
+2026-01-02 17:14:17 - INFO - ================================================================================
+
+
+===============================================
+        RESEARCH SESSION STATISTICS
+===============================================
+
+âœ… SESSION COMPLETED SUCCESSFULLY
+
+EXECUTION METRICS:
+-----------------------------------------------
+Total Agent Steps  : 6
+Search Calls       : 1
+Scrape Attempts    : 4
+Failed Scrapes     : 1
+Summaries Generated: 3
+
+TOKEN USAGE:
+-----------------------------------------------
+Input Tokens       : 9231
+Output Tokens      : 1440
+Total Tokens       : 10671
+
+TIMING INFORMATION:
+-----------------------------------------------
+Start Time         : 2026-01-02 17:13:45
+End Time           : 2026-01-02 17:14:17
+Duration           : 31.47 seconds
+
+FINAL SUMMARY:
+-----------------------------------------------
+- Participate in a 15-day AI Challenge led by Kesha Williams for beginners
+- No coding required, just practical skills applied to real tasks
+- Each day includes a short lesson, hands-on activity, and a quick win
+- By the end of the challenge, participants will understand how to build simple AI systems and create a no-code AI agent
+- Share progress and wins using the hashtag #15DayAI to increase confidence in using AI
+- Access 30-minute bitesized lessons delivered daily to learn AI skills quickly
+- Alumni stories showcase how AI is a life-changing skill, transforming careers and lives
+- Build a daily learning habit in just 30 minutes through guided lessons and real-world tasks
+- Earn certificates, tool discounts, and rewards for daily effort
+- Connect with various communities, view, post, and comment within the platform to enhance learning and engagement.
+
+===============================================
+Log File Path      : logs/2026/01/02/research_32345d13.log
+Session ID         : 32345d13
+===============================================
+           RESEARCH SESSION LOG END
+===============================================

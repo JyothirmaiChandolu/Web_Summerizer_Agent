@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Research Agent</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg-primary: #0a0e27;
+            --bg-secondary: #151b3d;
+            --bg-tertiary: #1e2749;
+            --text-primary: #e6eeff;
+            --text-secondary: #8b95c9;
+            --accent-primary: #00d9ff;
+            --accent-secondary: #7b2ff7;
+            --accent-tertiary: #ff006e;
+            --success: #00ff88;
+            --warning: #ffa500;
+            --error: #ff3366;
+            --border: #2a3458;
+            --glow: rgba(0, 217, 255, 0.3);
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: radial-gradient(ellipse at top, #1a1f3a 0%, #0a0e27 50%, #000000 100%);
+            color: var(--text-primary);
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, var(--accent-primary) 0%, transparent 70%);
+            opacity: 0.05;
+            top: -300px;
+            right: -300px;
+            pointer-events: none;
+            animation: float 20s infinite ease-in-out;
+        }
+
+        body::after {
+            content: '';
+            position: fixed;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, var(--accent-secondary) 0%, transparent 70%);
+            opacity: 0.05;
+            bottom: -250px;
+            left: -250px;
+            pointer-events: none;
+            animation: float 25s infinite ease-in-out reverse;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0) rotate(0deg); }
+            33% { transform: translate(30px, -30px) rotate(120deg); }
+            66% { transform: translate(-20px, 20px) rotate(240deg); }
+        }
+
+        .main-container {
+            width: 100%;
+            max-width: 1000px;
+            background: linear-gradient(135deg, rgba(21, 27, 61, 0.95) 0%, rgba(10, 14, 39, 0.98) 100%);
+            border-radius: 24px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6), 0 0 1px 1px rgba(0, 217, 255, 0.1);
+            overflow: hidden;
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(0, 217, 255, 0.1);
+            position: relative;
+            z-index: 1;
+        }
+
+        .header {
+            background: linear-gradient(135deg, rgba(0, 217, 255, 0.15) 0%, rgba(123, 47, 247, 0.15) 100%);
+            padding: 40px 30px;
+            text-align: center;
+            border-bottom: 1px solid var(--border);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--accent-primary), transparent);
+            animation: scan 3s infinite;
+        }
+
+        @keyframes scan {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--accent-primary);
+            margin-bottom: 10px;
+            text-shadow: 0 0 20px var(--glow);
+        }
+
+        .logo i {
+            font-size: 40px;
+            animation: pulse-glow 3s infinite;
+        }
+
+        @keyframes pulse-glow {
+            0%, 100% { 
+                filter: drop-shadow(0 0 10px var(--accent-primary));
+                transform: scale(1);
+            }
+            50% { 
+                filter: drop-shadow(0 0 20px var(--accent-primary));
+                transform: scale(1.05);
+            }
+        }
+
+        .tagline {
+            color: var(--text-secondary);
+            font-size: 14px;
+            letter-spacing: 0.5px;
+        }
+
+        .content {
+            padding: 35px;
+        }
+
+        .search-section {
+            margin-bottom: 30px;
+        }
+
+        .search-box {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 15px;
+            align-items: stretch;
+        }
+
+        .search-input {
+            flex: 1;
+            padding: 16px 20px;
+            border: 2px solid var(--border);
+            border-radius: 12px;
+            background: rgba(21, 27, 61, 0.6);
+            color: var(--text-primary);
+            font-size: 15px;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .search-input:focus {
+            outline: none;
+            border-color: var(--accent-primary);
+            box-shadow: 0 0 0 3px rgba(0, 217, 255, 0.1), 0 0 20px rgba(0, 217, 255, 0.2);
+            background: rgba(21, 27, 61, 0.8);
+        }
+
+        .search-input::placeholder {
+            color: var(--text-secondary);
+        }
+
+        .search-btn {
+            padding: 16px 28px;
+            background: linear-gradient(135deg, var(--accent-primary) 0%, var(--accent-secondary) 100%);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            white-space: nowrap;
+            flex-shrink: 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .search-btn::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+
+        .search-btn:hover:not(:disabled)::before {
+            width: 300px;
+            height: 300px;
+        }
+
+        .search-btn:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(0, 217, 255, 0.4);
+        }
+
+        .search-btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .search-btn i,
+        .search-btn span {
+            position: relative;
+            z-index: 1;
+        }
+
+        .options-toggle {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--text-secondary);
+            cursor: pointer;
+            font-size: 14px;
+            margin-bottom: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .options-toggle:hover {
+            color: var(--accent-primary);
+        }
+
+        .options-toggle i {
+            transition: transform 0.3s ease;
+        }
+
+        .options-content {
+            display: none;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .options-content.active {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        }
+
+        .option-group label {
+            display: block;
+            color: var(--text-secondary);
+            font-size: 13px;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        .option-group input,
+        .option-group select {
+            width: 100%;
+            padding: 12px 14px;
+            border: 2px solid var(--border);
+            border-radius: 10px;
+            background: rgba(21, 27, 61, 0.6);
+            color: var(--text-primary);
+            font-size: 14px;
+            transition: all 0.3s ease;
+        }
+
+        .option-group input:focus,
+        .option-group select:focus {
+            outline: none;
+            border-color: var(--accent-primary);
+            box-shadow: 0 0 0 3px rgba(0, 217, 255, 0.1);
+        }
+
+        .timeline {
+            display: none;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            padding: 25px;
+            background: linear-gradient(135deg, rgba(21, 27, 61, 0.4) 0%, rgba(30, 39, 73, 0.4) 100%);
+            border-radius: 16px;
+            position: relative;
+            border: 1px solid var(--border);
+        }
+
+        .timeline.active {
+            display: flex;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 8%;
+            right: 8%;
+            height: 3px;
+            background: linear-gradient(90deg, 
+                var(--border) 0%, 
+                var(--border) 25%, 
+                var(--border) 50%, 
+                var(--border) 75%, 
+                var(--border) 100%);
+            transform: translateY(-50%);
+            z-index: 0;
+            border-radius: 2px;
+        }
+
+        .timeline-step {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+            position: relative;
+            z-index: 1;
+            flex: 1;
+        }
+
+        .timeline-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--bg-tertiary) 0%, var(--bg-secondary) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-secondary);
+            font-size: 22px;
+            transition: all 0.4s ease;
+            border: 3px solid var(--bg-primary);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .timeline-step.active .timeline-icon {
+            background: linear-gradient(135deg, var(--accent-primary) 0%, var(--accent-secondary) 100%);
+            color: white;
+            animation: pulse-icon 2s infinite;
+            box-shadow: 0 0 30px var(--glow), 0 4px 15px rgba(0, 0, 0, 0.4);
+            border-color: var(--accent-primary);
+        }
+
+        .timeline-step.completed .timeline-icon {
+            background: linear-gradient(135deg, var(--success) 0%, #00cc6a 100%);
+            color: white;
+            border-color: var(--success);
+            box-shadow: 0 0 20px rgba(0, 255, 136, 0.3);
+        }
+
+        @keyframes pulse-icon {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.08); }
+        }
+
+        .timeline-label {
+            font-size: 12px;
+            color: var(--text-secondary);
+            font-weight: 600;
+            text-align: center;
+            letter-spacing: 0.3px;
+        }
+
+        .timeline-step.active .timeline-label,
+        .timeline-step.completed .timeline-label {
+            color: var(--text-primary);
+        }
+
+        .spinner {
+            display: inline-block;
+            width: 18px;
+            height: 18px;
+            border: 3px solid rgba(255, 255, 255, 0.2);
+            border-top-color: white;
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .results-section {
+            display: none;
+        }
+
+        .results-section.active {
+            display: block;
+        }
+
+        .section-title {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .section-title i {
+            color: var(--accent-primary);
+        }
+
+        .sources-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(450px, 1fr));
+            gap: 18px;
+            margin-bottom: 30px;
+        }
+
+        .source-card {
+            background: linear-gradient(135deg, rgba(21, 27, 61, 0.5) 0%, rgba(30, 39, 73, 0.5) 100%);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 22px;
+            transition: all 0.3s ease;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            min-height: 190px;
+            backdrop-filter: blur(10px);
+        }
+
+        .source-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4), 0 0 0 1px var(--accent-primary);
+            border-color: var(--accent-primary);
+        }
+
+        .source-status {
+            position: absolute;
+            top: 18px;
+            right: 18px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--warning);
+            box-shadow: 0 0 10px var(--warning);
+            animation: blink 2s infinite;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.4; }
+        }
+
+        .source-status.completed {
+            background: var(--success);
+            box-shadow: 0 0 10px var(--success);
+            animation: none;
+        }
+
+        .source-title {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            margin-right: 30px;
+            color: var(--text-primary);
+            line-height: 1.4;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .source-url {
+            font-size: 12px;
+            color: var(--accent-primary);
+            margin-bottom: 10px;
+            display: block;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            text-decoration: none;
+            word-break: break-all;
+            transition: all 0.3s ease;
+        }
+
+        .source-url:hover {
+            text-decoration: underline;
+            color: var(--accent-secondary);
+        }
+
+        .source-snippet {
+            font-size: 13px;
+            color: var(--text-secondary);
+            margin-bottom: 14px;
+            line-height: 1.6;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .source-actions {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: auto;
+        }
+
+        .btn-small {
+            padding: 10px 16px;
+            border-radius: 10px;
+            font-size: 12px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--accent-primary) 0%, var(--accent-secondary) 100%);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            box-shadow: 0 4px 15px rgba(0, 217, 255, 0.4);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: var(--bg-tertiary);
+            color: var(--text-primary);
+            border: 1px solid var(--border);
+        }
+
+        .btn-secondary:hover {
+            background: var(--bg-secondary);
+            border-color: var(--accent-primary);
+        }
+
+        .summary-box {
+            background: linear-gradient(135deg, rgba(21, 27, 61, 0.6) 0%, rgba(30, 39, 73, 0.6) 100%);
+            border-radius: 14px;
+            padding: 28px;
+            margin-bottom: 20px;
+            border: 1px solid var(--border);
+            backdrop-filter: blur(10px);
+        }
+
+        .summary-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 24px;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .summary-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        .summary-content {
+            color: var(--text-primary);
+            line-height: 1.9;
+            font-size: 15px;
+        }
+
+        .summary-content p {
+            margin-bottom: 14px;
+        }
+
+        .summary-content ul {
+            padding-left: 24px;
+        }
+
+        .summary-content li {
+            margin-bottom: 12px;
+            position: relative;
+        }
+
+        .summary-content li::marker {
+            color: var(--accent-primary);
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 80px 20px;
+            color: var(--text-secondary);
+        }
+
+        .empty-state i {
+            font-size: 80px;
+            margin-bottom: 25px;
+            background: linear-gradient(135deg, var(--accent-primary) 0%, var(--accent-secondary) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            opacity: 0.7;
+            animation: pulse-glow 3s infinite;
+        }
+
+        .empty-state h3 {
+            font-size: 24px;
+            margin-bottom: 12px;
+            color: var(--text-primary);
+        }
+
+        .empty-state p {
+            font-size: 15px;
+            color: var(--text-secondary);
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.85);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: linear-gradient(135deg, rgba(21, 27, 61, 0.98) 0%, rgba(10, 14, 39, 0.98) 100%);
+            border-radius: 20px;
+            padding: 35px;
+            max-width: 750px;
+            width: 100%;
+            max-height: 85vh;
+            overflow-y: auto;
+            position: relative;
+            border: 1px solid rgba(0, 217, 255, 0.2);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.7);
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: var(--bg-tertiary);
+            border: 1px solid var(--border);
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            cursor: pointer;
+            color: var(--text-primary);
+            font-size: 18px;
+            transition: all 0.3s ease;
+        }
+
+        .modal-close:hover {
+            background: var(--error);
+            color: white;
+            border-color: var(--error);
+            transform: rotate(90deg);
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .error-message {
+            background: rgba(255, 51, 102, 0.1);
+            border: 1px solid var(--error);
+            border-radius: 12px;
+            padding: 18px;
+            margin: 20px 0;
+            color: var(--error);
+        }
+
+        @media (max-width: 768px) {
+            .sources-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .search-box {
+                flex-direction: column;
+            }
+
+            .timeline {
+                overflow-x: auto;
+                padding: 20px 15px;
+            }
+
+            .main-container {
+                border-radius: 0;
+            }
+
+            .content {
+                padding: 25px 20px;
+            }
+
+            .summary-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+            height: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--bg-secondary);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--accent-primary);
+            border-radius: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--accent-secondary);
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <div class="header">
+            <div class="logo">
+                <i class="fas fa-robot"></i>
+                <span>AI Research Agent</span>
+            </div>
+            <div class="tagline">Advanced autonomous web research & intelligent summarization</div>
+        </div>
+
+        <div class="content">
+            <div class="search-section">
+                <div class="search-box">
+                    <input 
+                        type="text" 
+                        class="search-input" 
+                        id="searchInput"
+                        placeholder="Enter research topic... e.g., 'Quantum computing breakthroughs 2024'"
+                        onkeypress="if(event.key === 'Enter') startResearch()"
+                    >
+                    <button class="search-btn" id="searchBtn" onclick="startResearch()">
+                        <i class="fas fa-search"></i>
+                        <span>Research</span>
+                    </button>
+                </div>
+
+                <div class="options-toggle" onclick="toggleOptions()">
+                    <i class="fas fa-sliders-h"></i>
+                    <span>Advanced Options</span>
+                    <i class="fas fa-chevron-down" id="optionsChevron" style="margin-left: auto;"></i>
+                </div>
+
+                <div class="options-content" id="optionsContent">
+                    <div class="option-group">
+                        <label>Number of Sources</label>
+                        <input type="number" id="numSources" value="4" min="2" max="10">
+                    </div>
+                    <div class="option-group">
+                        <label>Language Preference</label>
+                        <select id="language">
+                            <option value="en">English</option>
+                            <option value="es">Spanish</option>
+                            <option value="fr">French</option>
+                            <option value="de">German</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline" id="timeline">
+                <div class="timeline-step" id="step1">
+                    <div class="timeline-icon"><i class="fas fa-search"></i></div>
+                    <div class="timeline-label">Searching</div>
+                </div>
+                <div class="timeline-step" id="step2">
+                    <div class="timeline-icon"><i class="fas fa-globe"></i></div>
+                    <div class="timeline-label">Scraping</div>
+                </div>
+                <div class="timeline-step" id="step3">
+                    <div class="timeline-icon"><i class="fas fa-file-alt"></i></div>
+                    <div class="timeline-label">Summarizing</div>
+                </div>
+                <div class="timeline-step" id="step4">
+                    <div class="timeline-icon"><i class="fas fa-layer-group"></i></div>
+                    <div class="timeline-label">Combining</div>
+                </div>
+                <div class="timeline-step" id="step5">
+                    <div class="timeline-icon"><i class="fas fa-check"></i></div>
+                    <div class="timeline-label">Complete</div>
+                </div>
+            </div>
+
+            <div class="results-section" id="resultsSection">
+                <div id="sourcesContainer" class="hidden">
+                    <h3 class="section-title">
+                        <i class="fas fa-link"></i>
+                        Sources Analyzed
+                    </h3>
+                    <div class="sources-grid" id="sourcesGrid"></div>
+                </div>
+
+                <div id="summaryContainer" class="hidden">
+                    <div class="summary-box">
+                        <div class="summary-header">
+                            <h3 class="section-title" style="margin: 0;">
+                                <i class="fas fa-brain"></i>
+                                Final Summary
+                            </h3>
+                            <div class="summary-actions">
+                                <button class="btn-small btn-primary" onclick="copySummary()">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <button class="btn-small btn-primary" onclick="downloadSummary()">
+                                    <i class="fas fa-download"></i> Download
+                                </button>
+                            </div>
+                        </div>
+                        <div class="summary-content" id="summaryContent"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="empty-state" id="emptyState">
+                <i class="fas fa-robot"></i>
+                <h3>Ready to Research</h3>
+                <p>Enter a topic above to begin comprehensive AI-powered web research</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script>
+        const API_URL = window.location.origin;
+        let currentSources = [];
+        let currentQuery = '';
+
+        function toggleOptions() {
+            const content = document.getElementById('optionsContent');
+            const chevron = document.getElementById('optionsChevron');
+            content.classList.toggle('active');
+            chevron.style.transform = content.classList.contains('active') ? 'rotate(180deg)' : 'rotate(0deg)';
+        }
+
+        async function startResearch() {
+            const query = document.getElementById('searchInput').value.trim();
+            if (!query) {
+                alert('Please enter a research topic');
+                return;
+            }
+
+            currentQuery = query;
+            const numSources = parseInt(document.getElementById('numSources').value);
+            const language = document.getElementById('language').value;
+
+            document.getElementById('timeline').classList.add('active');
+            document.getElementById('resultsSection').classList.add('active');
+            document.getElementById('emptyState').classList.add('hidden');
+            document.getElementById('sourcesContainer').classList.add('hidden');
+            document.getElementById('summaryContainer').classList.add('hidden');
+
+            document.getElementById('sourcesGrid').innerHTML = '';
+            document.getElementById('summaryContent').innerHTML = '';
+
+            for (let i = 1; i <= 5; i++) {
+                const step = document.getElementById(`step${i}`);
+                step.classList.remove('active', 'completed');
+            }
+
+            const searchBtn = document.getElementById('searchBtn');
+            searchBtn.disabled = true;
+            searchBtn.innerHTML = '<div class="spinner"></div><span>Researching...</span>';
+
+            try {
+                updateTimelineStep(1, 'active');
+                
+                const response = await fetch(`${API_URL}/api/research`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        query: query,
+                        num_sources: numSources,
+                        language: language
+                    })
+                });
+
+                if (!response.ok) {
+                    const errorText = await response.text();
+                    throw new Error(`Research failed: ${response.status} - ${errorText}`);
+                }
+
+                const data = await response.json();
+                
+                updateTimelineStep(1, 'completed');
+                updateTimelineStep(2, 'active');
+                await sleep(800);
+                
+                updateTimelineStep(2, 'completed');
+                updateTimelineStep(3, 'active');
+                await sleep(800);
+                
+                updateTimelineStep(3, 'completed');
+                updateTimelineStep(4, 'active');
+                await sleep(800);
+                
+                updateTimelineStep(4, 'completed');
+                updateTimelineStep(5, 'active');
+                await sleep(500);
+                
+                updateTimelineStep(5, 'completed');
+
+                currentSources = data.sources || [];
+                displaySources(data.sources || []);
+                displayFinalSummary(data.final_summary || 'No summary generated');
+
+                document.getElementById('sourcesContainer').classList.remove('hidden');
+                document.getElementById('summaryContainer').classList.remove('hidden');
+
+            } catch (error) {
+                console.error('Research error:', error);
+                
+                const errorDiv = document.createElement('div');
+                errorDiv.className = 'error-message';
+                errorDiv.innerHTML = `
+                    <strong>Error:</strong> ${error.message}<br>
+                    <small>Make sure the backend server is running at ${API_URL}</small>
+                `;
+                document.getElementById('resultsSection').appendChild(errorDiv);
+                
+                for (let i = 1; i <= 5; i++) {
+                    document.getElementById(`step${i}`).classList.remove('active', 'completed');
+                }
+                
+                document.getElementById('timeline').classList.remove('active');
+            } finally {
+                searchBtn.disabled = false;
+                searchBtn.innerHTML = '<i class="fas fa-search"></i><span>Research</span>';
+            }
+        }
+
+        function updateTimelineStep(step, status) {
+            const stepElement = document.getElementById(`step${step}`);
+            stepElement.classList.remove('active', 'completed');
+            if (status) {
+                stepElement.classList.add(status);
+            }
+        }
+
+        function displaySources(sources) {
+            const grid = document.getElementById('sourcesGrid');
+            grid.innerHTML = '';
+
+            sources.forEach((source, index) => {
+                const card = document.createElement('div');
+                card.className = 'source-card';
+                card.innerHTML = `
+                    <div class="source-status ${source.status}"></div>
+                    <div class="source-title">${escapeHtml(source.title)}</div>
+                    <a href="${escapeHtml(source.link)}" target="_blank" class="source-url">${escapeHtml(source.link)}</a>
+                    <div class="source-snippet">${escapeHtml(source.snippet)}</div>
+                    <div class="source-actions">
+                        ${source.summary ? `<button class="btn-small btn-primary" onclick="viewSummary(${index})">
+                            <i class="fas fa-eye"></i> View Summary
+                        </button>` : ''}
+                        <button class="btn-small btn-secondary" onclick="window.open('${escapeHtml(source.link)}', '_blank')">
+                            <i class="fas fa-external-link-alt"></i> Open
+                        </button>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function displayFinalSummary(summary) {
+            const content = document.getElementById('summaryContent');
+            content.innerHTML = formatSummary(summary);
+        }
+
+        function formatSummary(text) {
+            const lines = text.split('\n').filter(line => line.trim());
+            let html = '';
+            let inList = false;
+            
+            lines.forEach(line => {
+                const trimmed = line.trim();
+                if (trimmed.startsWith('-') || trimmed.startsWith('•') || trimmed.startsWith('*')) {
+                    if (!inList) {
+                        html += '<ul>';
+                        inList = true;
+                    }
+                    html += `<li>${escapeHtml(trimmed.replace(/^[-•*]\s*/, ''))}</li>`;
+                } else {
+                    if (inList) {
+                        html += '</ul>';
+                        inList = false;
+                    }
+                    if (trimmed) {
+                        html += `<p>${escapeHtml(trimmed)}</p>`;
+                    }
+                }
+            });
+            
+            if (inList) {
+                html += '</ul>';
+            }
+            
+            return html || '<p>No summary available</p>';
+        }
+
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+
+        function viewSummary(index) {
+            const source = currentSources[index];
+            const modalBody = document.getElementById('modalBody');
+            modalBody.innerHTML = `
+                <h2 style="margin-bottom: 20px; color: var(--text-primary);">${escapeHtml(source.title)}</h2>
+                <div style="background: var(--bg-primary); padding: 20px; border-radius: 12px; line-height: 1.8;">
+                    ${formatSummary(source.summary || 'No summary available')}
+                </div>
+            `;
+            document.getElementById('modal').classList.add('active');
+        }
+
+        function closeModal() {
+            document.getElementById('modal').classList.remove('active');
+        }
+
+        function copySummary() {
+            const content = document.getElementById('summaryContent').innerText;
+            navigator.clipboard.writeText(content).then(() => {
+                alert('Summary copied to clipboard!');
+            });
+        }
+
+        async function downloadSummary() {
+            try {
+                const response = await fetch(`${API_URL}/api/download`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        query: currentQuery,
+                        summary: document.getElementById('summaryContent').innerText
+                    })
+                });
+
+                if (!response.ok) {
+                    throw new Error('Failed to generate report');
+                }
+
+                const blob = await response.blob();
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `research_report_${Date.now()}.txt`;
+                a.click();
+                URL.revokeObjectURL(url);
+            } catch (error) {
+                console.error('Download error:', error);
+                alert('Failed to download report. Using fallback...');
+                
+                // Fallback to simple download
+                const content = document.getElementById('summaryContent').innerText;
+                const blob = new Blob([content], { type: 'text/plain' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = 'research_summary.txt';
+                a.click();
+                URL.revokeObjectURL(url);
+            }
+        }
+
+        function sleep(ms) {
+            return new Promise(resolve => setTimeout(resolve, ms));
+        }
+
+        window.onclick = function(event) {
+            const modal = document.getElementById('modal');
+            if (event.target === modal) {
+                closeModal();
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "session_id": "32345d13",
+  "start_time": "2026-01-02T17:13:45.777971",
+  "end_time": "2026-01-02T17:14:17.244344",
+  "duration_seconds": 31.466373,
+  "agent_steps": 6,
+  "search_calls": 1,
+  "scrape_calls": 4,
+  "failed_scrapes": 1,
+  "summaries_generated": 3,
+  "input_tokens": 9231,
+  "output_tokens": 1440,
+  "total_tokens": 10671,
+  "error": null
+}

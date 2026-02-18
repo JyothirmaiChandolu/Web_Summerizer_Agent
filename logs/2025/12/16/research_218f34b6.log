@@ -1,0 +1,134 @@
+===============================================
+           AI RESEARCH SESSION LOG
+===============================================
+Author Name        : AI Research Agent
+Project Name       : AI Research Agent
+Project Description: Automated web research and summarization system
+Log Session ID     : 218f34b6
+Date Created       : 2025-12-16 16:15:34
+===============================================
+RESEARCH PARAMETERS:
+-----------------------------------------------
+Query              : AI in healthcare
+Number of Sources  : 6
+Language           : en
+===============================================
+
+2025-12-16 16:15:34 - INFO - ================================================================================
+2025-12-16 16:15:34 - INFO - RESEARCH SESSION STARTED
+2025-12-16 16:15:34 - INFO - ================================================================================
+2025-12-16 16:15:34 - INFO - Session ID: 218f34b6
+2025-12-16 16:15:34 - INFO - Query: AI in healthcare
+2025-12-16 16:15:34 - INFO - ================================================================================
+2025-12-16 16:15:34 - INFO - 
+2025-12-16 16:15:34 - INFO - 
+2025-12-16 16:15:34 - INFO - ================================================================================
+2025-12-16 16:15:34 - INFO - AGENT EXECUTION STARTED
+2025-12-16 16:15:34 - INFO - ================================================================================
+2025-12-16 16:15:35 - INFO - 🔍 Searching web for: AI in healthcare (language: en)
+2025-12-16 16:15:37 - INFO - ✅ Found 6 URLs from search
+2025-12-16 16:15:37 - INFO -   1. https://pmc.ncbi.nlm.nih.gov/articles/PMC8285156/
+2025-12-16 16:15:37 - INFO -   2. https://www.foreseemed.com/artificial-intelligence-in-healthcare
+2025-12-16 16:15:37 - INFO -   3. https://www.weforum.org/stories/2025/08/ai-transforming-global-health/
+2025-12-16 16:15:37 - INFO -   4. https://www.coursera.org/specializations/ai-healthcare
+2025-12-16 16:15:37 - INFO -   5. https://pmc.ncbi.nlm.nih.gov/articles/PMC11612599/
+2025-12-16 16:15:37 - INFO -   6. https://health.ec.europa.eu/ehealth-digital-health-and-care/artificial-intelligence-healthcare_en
+2025-12-16 16:15:39 - INFO - 📄 Attempting to scrape: https://pmc.ncbi.nlm.nih.gov/articles/PMC8285156/
+2025-12-16 16:15:40 - INFO - ✅ Successfully scraped 3000 characters from https://pmc.ncbi.nlm.nih.gov/articles/PMC8285156/
+2025-12-16 16:15:40 - INFO - 🤖 Generating summary with LLM...
+2025-12-16 16:15:41 - INFO - ✅ Summary #1 generated successfully
+2025-12-16 16:15:41 - INFO - Summary preview: - Official websites use .gov domain, which belongs to government organizations in the United States
+- Secure .gov websites use HTTPS to ensure safe connection
+- Address for correspondence: Dr Junaid B...
+2025-12-16 16:15:42 - INFO - 📄 Attempting to scrape: https://www.foreseemed.com/artificial-intelligence-in-healthcare
+2025-12-16 16:15:42 - INFO - ✅ Successfully scraped 3000 characters from https://www.foreseemed.com/artificial-intelligence-in-healthcare
+2025-12-16 16:15:42 - INFO - 🤖 Generating summary with LLM...
+2025-12-16 16:15:44 - INFO - ✅ Summary #2 generated successfully
+2025-12-16 16:15:44 - INFO - Summary preview: - Artificial intelligence in healthcare has revolutionized patient diagnosis, treatment, and monitoring
+- AI impacts every aspect of the medical ecosystem, from research to patient engagement
+- AI del...
+2025-12-16 16:15:45 - INFO - 📄 Attempting to scrape: https://www.weforum.org/stories/2025/08/ai-transforming-global-health/
+2025-12-16 16:15:46 - INFO - ✅ Successfully scraped 3000 characters from https://www.weforum.org/stories/2025/08/ai-transforming-global-health/
+2025-12-16 16:15:46 - INFO - 🤖 Generating summary with LLM...
+2025-12-16 16:15:47 - INFO - ✅ Summary #3 generated successfully
+2025-12-16 16:15:47 - INFO - Summary preview: - AI has the potential to bridge the gap in global healthcare access and help achieve universal health coverage by 2030
+- Healthcare industry is lagging behind in AI adoption compared to other industr...
+2025-12-16 16:15:48 - INFO - 📄 Attempting to scrape: https://www.coursera.org/specializations/ai-healthcare
+2025-12-16 16:15:50 - INFO - ✅ Successfully scraped 3000 characters from https://www.coursera.org/specializations/ai-healthcare
+2025-12-16 16:15:50 - INFO - 🤖 Generating summary with LLM...
+2025-12-16 16:15:51 - INFO - ✅ Summary #4 generated successfully
+2025-12-16 16:15:51 - INFO - Summary preview: - AI has the potential to transform healthcare by analyzing various data sources to improve patient care and diagnoses
+- The specialization discusses current and future applications of AI in healthcar...
+2025-12-16 16:15:52 - INFO - 📄 Attempting to scrape: https://pmc.ncbi.nlm.nih.gov/articles/PMC11612599/
+2025-12-16 16:15:53 - INFO - ✅ Successfully scraped 3000 characters from https://pmc.ncbi.nlm.nih.gov/articles/PMC11612599/
+2025-12-16 16:15:53 - INFO - 🤖 Generating summary with LLM...
+2025-12-16 16:15:54 - INFO - ✅ Summary #5 generated successfully
+2025-12-16 16:15:54 - INFO - Summary preview: - Official websites use .gov domain
+- .gov websites belong to official government organizations in the United States
+- Secure .gov websites use HTTPS
+- Sensitive information should only be shared on o...
+2025-12-16 16:15:55 - INFO - 📄 Attempting to scrape: https://health.ec.europa.eu/ehealth-digital-health-and-care/artificial-intelligence-healthcare_en
+2025-12-16 16:15:57 - INFO - ✅ Successfully scraped 3000 characters from https://health.ec.europa.eu/ehealth-digital-health-and-care/artificial-intelligence-healthcare_en
+2025-12-16 16:15:57 - INFO - 🤖 Generating summary with LLM...
+2025-12-16 16:15:59 - INFO - ✅ Summary #6 generated successfully
+2025-12-16 16:15:59 - INFO - Summary preview: - AI has evolved from a promise to a tangible reality in healthcare
+- AI is reshaping healthcare delivery and presents opportunities to revolutionize healthcare
+- Practical applications of AI in clini...
+2025-12-16 16:16:00 - INFO - 📊 Generating final summary from 6 collected summaries
+2025-12-16 16:16:00 - INFO - 🤖 Invoking LLM for final summary reduction...
+2025-12-16 16:16:02 - INFO - ✅ Final summary generated successfully
+2025-12-16 16:16:02 - INFO - Final summary length: 1449 characters
+2025-12-16 16:16:04 - INFO - 
+2025-12-16 16:16:04 - INFO - ✅ Agent execution completed with 8 intermediate steps
+2025-12-16 16:16:04 - INFO - ✅ Collected 6 summaries
+2025-12-16 16:16:09 - INFO - 
+2025-12-16 16:16:09 - INFO - ================================================================================
+2025-12-16 16:16:09 - INFO - RESEARCH SESSION COMPLETED
+2025-12-16 16:16:09 - INFO - ================================================================================
+
+
+===============================================
+        RESEARCH SESSION STATISTICS
+===============================================
+
+âœ… SESSION COMPLETED SUCCESSFULLY
+
+EXECUTION METRICS:
+-----------------------------------------------
+Total Agent Steps  : 8
+Search Calls       : 1
+Scrape Attempts    : 6
+Failed Scrapes     : 0
+Summaries Generated: 6
+
+TOKEN USAGE:
+-----------------------------------------------
+Input Tokens       : 14860
+Output Tokens      : 2559
+Total Tokens       : 17419
+
+TIMING INFORMATION:
+-----------------------------------------------
+Start Time         : 2025-12-16 16:15:34
+End Time           : 2025-12-16 16:16:09
+Duration           : 35.49 seconds
+
+FINAL SUMMARY:
+-----------------------------------------------
+- Official websites using .gov domain ensure secure connections with HTTPS and belong to government organizations in the United States
+- AI in healthcare has transformed patient diagnosis, treatment, and monitoring, impacting all aspects of the medical ecosystem
+- Challenges in healthcare, including improving population health, patient experience, caregiver experience, and reducing costs, can be addressed with technology and AI
+- AI delivers accurate diagnoses, personalized treatment plans, and streamlines workflows by analyzing vast amounts of clinical data
+- Applications of AI in healthcare range from scanning radiology images to predicting outcomes and improving clinical trial design
+- IBM's Watson and other tech giants like Apple, Microsoft, and Amazon are investing heavily in AI technologies for healthcare revolution
+- AI has the potential to bridge the gap in global healthcare access and help achieve universal health coverage by 2030
+- Private investment in AI in healthcare varies, with digital health solutions showing promise in improving efficiency, reducing costs, and enhancing health outcomes
+- AI is recognized as the future of medicine, improving care quality, reducing costs, and enhancing efficiency in the healthcare industry
+- AI-driven innovations in medicines, supported by reform in EU pharmaceutical legislation, accelerate medicines discovery, development, clinical trials, manufacturing, and pharmacovigilance.
+
+===============================================
+Log File Path      : logs/2025/12/16/research_218f34b6.log
+Session ID         : 218f34b6
+===============================================
+           RESEARCH SESSION LOG END
+===============================================

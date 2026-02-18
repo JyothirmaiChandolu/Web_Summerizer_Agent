@@ -1,0 +1,132 @@
+===============================================
+           AI RESEARCH SESSION LOG
+===============================================
+Author Name        : AI Research Agent
+Project Name       : AI Research Agent
+Project Description: Automated web research and summarization system
+Log Session ID     : f78602f6
+Date Created       : 2025-12-17 11:12:03
+===============================================
+RESEARCH PARAMETERS:
+-----------------------------------------------
+Query              : MHK Tech INC
+Number of Sources  : 4
+Language           : en
+===============================================
+
+2025-12-17 11:12:03 - INFO - ================================================================================
+2025-12-17 11:12:03 - INFO - RESEARCH SESSION STARTED
+2025-12-17 11:12:03 - INFO - ================================================================================
+2025-12-17 11:12:03 - INFO - Session ID: f78602f6
+2025-12-17 11:12:03 - INFO - Query: MHK Tech INC
+2025-12-17 11:12:03 - INFO - ================================================================================
+2025-12-17 11:12:03 - INFO - 
+2025-12-17 11:12:03 - INFO - 
+2025-12-17 11:12:03 - INFO - ================================================================================
+2025-12-17 11:12:03 - INFO - AGENT EXECUTION STARTED
+2025-12-17 11:12:03 - INFO - ================================================================================
+2025-12-17 11:12:04 - INFO - 🔍 Searching web for: MHK Tech INC information (language: en)
+2025-12-17 11:12:06 - INFO - ✅ Found 8 URLs from search
+2025-12-17 11:12:06 - INFO -   1. https://www.mhktechinc.com/
+2025-12-17 11:12:06 - INFO -   2. https://www.linkedin.com/company/mhktechinc
+2025-12-17 11:12:06 - INFO -   3. https://www.jari.com/business-directory/mhk-technologies-inc/
+2025-12-17 11:12:06 - INFO -   4. https://www.zoominfo.com/c/mhk-tech-inc/458017485
+2025-12-17 11:12:06 - INFO -   5. https://www.bloomberg.com/profile/company/0024220D:US
+2025-12-17 11:12:06 - INFO -   6. https://ensun.io/company/mhk-tech-inc-64a7a64c58001ca707bbb388
+2025-12-17 11:12:06 - INFO -   7. https://www.crunchbase.com/organization/mhk-tech
+2025-12-17 11:12:06 - INFO -   8. https://www.mhktechinc.com/copy-of-who-we-are
+2025-12-17 11:12:07 - INFO - 📄 Attempting to scrape: https://www.mhktechinc.com/
+2025-12-17 11:12:07 - WARNING - ❌ Failed to scrape: https://www.mhktechinc.com/
+2025-12-17 11:12:08 - INFO - 📄 Attempting to scrape: https://www.linkedin.com/company/mhktechinc
+2025-12-17 11:12:09 - INFO - ✅ Successfully scraped 2061 characters from https://www.linkedin.com/company/mhktechinc
+2025-12-17 11:12:09 - INFO - 🤖 Generating summary with LLM...
+2025-12-17 11:12:10 - INFO - ✅ Summary #1 generated successfully
+2025-12-17 11:12:10 - INFO - Summary preview: - MHK TECH INC delivers enterprise cloud solutions globally
+- Provides tailored software-based solutions for businesses after understanding their core ethics
+- Expertise in developing state-of-the-art...
+2025-12-17 11:12:11 - INFO - 📄 Attempting to scrape: https://www.zoominfo.com/c/mhk-tech-inc/458017485
+2025-12-17 11:12:11 - WARNING - ❌ Failed to scrape: https://www.zoominfo.com/c/mhk-tech-inc/458017485
+2025-12-17 11:12:12 - INFO - 📄 Attempting to scrape: https://www.jari.com/business-directory/mhk-technologies-inc/
+2025-12-17 11:12:16 - INFO - ✅ Successfully scraped 1567 characters from https://www.jari.com/business-directory/mhk-technologies-inc/
+2025-12-17 11:12:16 - INFO - 🤖 Generating summary with LLM...
+2025-12-17 11:12:17 - INFO - ✅ Summary #2 generated successfully
+2025-12-17 11:12:17 - INFO - Summary preview: - MHK Technologies, Inc. is a Woman Owned, Small business founded in 2009
+- They offer reliable, efficient and affordable solutions for data centers and critical power needs
+- Provide total turn-key s...
+2025-12-17 11:12:18 - INFO - 📄 Attempting to scrape: https://www.bloomberg.com/profile/company/0024220D:US
+2025-12-17 11:12:22 - WARNING - ❌ Failed to scrape: https://www.bloomberg.com/profile/company/0024220D:US
+2025-12-17 11:12:23 - INFO - 📄 Attempting to scrape: https://ensun.io/company/mhk-tech-inc-64a7a64c58001ca707bbb388
+2025-12-17 11:12:23 - WARNING - ❌ Failed to scrape: https://ensun.io/company/mhk-tech-inc-64a7a64c58001ca707bbb388
+2025-12-17 11:12:24 - INFO - 📄 Attempting to scrape: https://www.crunchbase.com/organization/mhk-tech
+2025-12-17 11:12:24 - WARNING - ❌ Failed to scrape: https://www.crunchbase.com/organization/mhk-tech
+2025-12-17 11:12:25 - INFO - 📄 Attempting to scrape: https://www.mhktechinc.com/copy-of-who-we-are
+2025-12-17 11:12:25 - INFO - ✅ Successfully scraped 3000 characters from https://www.mhktechinc.com/copy-of-who-we-are
+2025-12-17 11:12:25 - INFO - 🤖 Generating summary with LLM...
+2025-12-17 11:12:27 - INFO - ✅ Summary #3 generated successfully
+2025-12-17 11:12:27 - INFO - Summary preview: - Company values problem solving, collaboration, and integrity
+- Focus on AI and data services to help clients achieve goals
+- Started with vision to help organizations understand data usage
+- Built s...
+2025-12-17 11:12:28 - INFO - 📄 Attempting to scrape: https://www.mhktechinc.com/
+2025-12-17 11:12:28 - INFO - ✅ Successfully scraped 857 characters from https://www.mhktechinc.com/
+2025-12-17 11:12:28 - INFO - 🤖 Generating summary with LLM...
+2025-12-17 11:12:29 - INFO - ✅ Summary #4 generated successfully
+2025-12-17 11:12:29 - INFO - Summary preview: - MHK delivers efficient and custom-made solutions to meet specific business requirements
+- Teams collaborate with clients to align goals and achieve exceptional outcomes
+- Offers comprehensive data m...
+2025-12-17 11:12:30 - INFO - 📊 Generating final summary from 4 collected summaries
+2025-12-17 11:12:30 - INFO - 🤖 Invoking LLM for final summary reduction...
+2025-12-17 11:12:31 - INFO - ✅ Final summary generated successfully
+2025-12-17 11:12:31 - INFO - Final summary length: 1226 characters
+2025-12-17 11:12:33 - INFO - 
+2025-12-17 11:12:33 - INFO - ✅ Agent execution completed with 11 intermediate steps
+2025-12-17 11:12:33 - INFO - ✅ Collected 4 summaries
+2025-12-17 11:12:39 - INFO - 
+2025-12-17 11:12:39 - INFO - ================================================================================
+2025-12-17 11:12:39 - INFO - RESEARCH SESSION COMPLETED
+2025-12-17 11:12:39 - INFO - ================================================================================
+
+
+===============================================
+        RESEARCH SESSION STATISTICS
+===============================================
+
+âœ… SESSION COMPLETED SUCCESSFULLY
+
+EXECUTION METRICS:
+-----------------------------------------------
+Total Agent Steps  : 11
+Search Calls       : 1
+Scrape Attempts    : 9
+Failed Scrapes     : 5
+Summaries Generated: 4
+
+TOKEN USAGE:
+-----------------------------------------------
+Input Tokens       : 25308
+Output Tokens      : 2776
+Total Tokens       : 28084
+
+TIMING INFORMATION:
+-----------------------------------------------
+Start Time         : 2025-12-17 11:12:03
+End Time           : 2025-12-17 11:12:39
+Duration           : 36.19 seconds
+
+FINAL SUMMARY:
+-----------------------------------------------
+- MHK TECH INC, founded in 2009, delivers enterprise cloud solutions globally with a focus on tailored software-based solutions for businesses.
+- Expertise in developing state-of-the-art products for efficient business operations, including custom applications for growth and financial planning.
+- Provides prompt responses within a few hours to 24 hours for inquiries and information requests.
+- Offers reliable, efficient, and affordable solutions for data centers and critical power needs, working closely with American Switch Company (ASCO).
+- Partnering with startups like Blue Star Power Systems Inc., MHK Technologies, Inc. staff and consultants have 80 years of combined experience in the Data Center Market-place.
+- Values problem solving, collaboration, and integrity, with a focus on AI and data services to help clients achieve goals.
+- Known for developing data connector product "Toreo Data" to solve heterogeneous data problems and for delivering innovative, high-quality solutions that drive business value.
+- Teams collaborate with clients to align goals and achieve exceptional outcomes, offering comprehensive data management, analysis, and ML/AI engineering services while ensuring timeliness and security.
+
+===============================================
+Log File Path      : logs/2025/12/17/research_f78602f6.log
+Session ID         : f78602f6
+===============================================
+           RESEARCH SESSION LOG END
+===============================================

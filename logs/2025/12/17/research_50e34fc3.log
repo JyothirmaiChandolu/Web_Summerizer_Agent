@@ -1,0 +1,129 @@
+===============================================
+           AI RESEARCH SESSION LOG
+===============================================
+Author Name        : AI Research Agent
+Project Name       : AI Research Agent
+Project Description: Automated web research and summarization system
+Log Session ID     : 50e34fc3
+Date Created       : 2025-12-17 21:20:09
+===============================================
+RESEARCH PARAMETERS:
+-----------------------------------------------
+Query              : Real-Time Deepfake Detection
+Number of Sources  : 4
+Language           : en
+===============================================
+
+2025-12-17 21:20:09 - INFO - ================================================================================
+2025-12-17 21:20:09 - INFO - RESEARCH SESSION STARTED
+2025-12-17 21:20:09 - INFO - ================================================================================
+2025-12-17 21:20:09 - INFO - Session ID: 50e34fc3
+2025-12-17 21:20:09 - INFO - Query: Real-Time Deepfake Detection
+2025-12-17 21:20:09 - INFO - ================================================================================
+2025-12-17 21:20:09 - INFO - 
+2025-12-17 21:20:09 - INFO - 
+2025-12-17 21:20:09 - INFO - ================================================================================
+2025-12-17 21:20:09 - INFO - AGENT EXECUTION STARTED
+2025-12-17 21:20:09 - INFO - ================================================================================
+2025-12-17 21:20:09 - INFO - 🔍 Searching web for: Real-Time Deepfake Detection (language: en)
+2025-12-17 21:20:15 - INFO - Found 7 URLs from search
+2025-12-17 21:20:15 - INFO -   1. https://www.realitydefender.com/
+2025-12-17 21:20:15 - INFO -   2. https://github.com/Zhreyu/Realtime-Deepfake-Detection
+2025-12-17 21:20:15 - INFO -   3. https://truly.ws/
+2025-12-17 21:20:15 - INFO -   4. https://engineering.nyu.edu/news/nyu-researchers-develop-new-real-time-deepfake-detection-method
+2025-12-17 21:20:15 - INFO -   5. https://netarx.com/
+2025-12-17 21:20:15 - INFO -   6. https://www.intel.com/content/www/us/en/research/trusted-media-deepfake-detection.html
+2025-12-17 21:20:15 - INFO -   7. https://www.resemble.ai/detect/
+2025-12-17 21:20:16 - INFO - 📄 Attempting to scrape: https://www.realitydefender.com/
+2025-12-17 21:20:17 - WARNING - Failed to scrape: https://www.realitydefender.com/
+2025-12-17 21:20:18 - INFO - 📄 Attempting to scrape: https://github.com/Zhreyu/Realtime-Deepfake-Detection
+2025-12-17 21:20:19 - INFO - Successfully scraped 1839 characters from https://github.com/Zhreyu/Realtime-Deepfake-Detection
+2025-12-17 21:20:19 - INFO - Generating summary with LLM...
+2025-12-17 21:20:20 - INFO - Summary #1 generated successfully
+2025-12-17 21:20:20 - INFO - Summary preview: - Real-time deepfake detection system implemented in PyTorch
+- Detects manipulated videos or images using AI to swap faces or modify visual content
+- Goal is to detect deepfake videos in real-time
+- U...
+2025-12-17 21:20:21 - INFO - 📄 Attempting to scrape: https://truly.ws/
+2025-12-17 21:20:23 - INFO - Successfully scraped 2057 characters from https://truly.ws/
+2025-12-17 21:20:23 - INFO - Generating summary with LLM...
+2025-12-17 21:20:25 - INFO - Summary #2 generated successfully
+2025-12-17 21:20:25 - INFO - Summary preview: - Solution integrates with digital communication layers to protect against AI-generated fraud and identity theft
+- Monitors user behavior, roles, and activities to block social engineering and imperso...
+2025-12-17 21:20:26 - INFO - 📄 Attempting to scrape: https://engineering.nyu.edu/news/nyu-researchers-develop-new-real-time-deepfake-detection-method
+2025-12-17 21:20:28 - INFO - Successfully scraped 455 characters from https://engineering.nyu.edu/news/nyu-researchers-develop-new-real-time-deepfake-detection-method
+2025-12-17 21:20:28 - INFO - Generating summary with LLM...
+2025-12-17 21:20:30 - INFO - Summary #3 generated successfully
+2025-12-17 21:20:30 - INFO - Summary preview: 
+- Associate Professor Chinmay Hegde is leading research to combat real-time deepfakes
+- His team developed eight visual and 22 audio challenges to expose AI-generated content
+- Challenges include han...
+2025-12-17 21:20:30 - INFO - 📄 Attempting to scrape: https://netarx.com/
+2025-12-17 21:20:31 - WARNING - Failed to scrape: https://netarx.com/
+2025-12-17 21:20:32 - INFO - 📄 Attempting to scrape: https://www.intel.com/content/www/us/en/research/trusted-media-deepfake-detection.html
+2025-12-17 21:20:33 - INFO - Successfully scraped 502 characters from https://www.intel.com/content/www/us/en/research/trusted-media-deepfake-detection.html
+2025-12-17 21:20:33 - INFO - Generating summary with LLM...
+2025-12-17 21:20:34 - INFO - Summary #4 generated successfully
+2025-12-17 21:20:34 - INFO - Summary preview: - Browser version not recommended for site
+- Deepfakes causing trust issues online
+- Intel developing FakeCatcher AI tool for detecting fake media
+- FakeCatcher now optimized for real-time deepfake de...
+2025-12-17 21:20:34 - INFO - Generating final summary from 4 collected summaries
+2025-12-17 21:20:34 - INFO - 🤖 Invoking LLM for final summary reduction...
+2025-12-17 21:20:37 - INFO - Final summary generated successfully
+2025-12-17 21:20:37 - INFO - Final summary length: 1337 characters
+2025-12-17 21:20:40 - INFO - 
+2025-12-17 21:20:40 - INFO - ✅ Agent execution completed with 8 intermediate steps
+2025-12-17 21:20:40 - INFO - ✅ Collected 4 summaries
+2025-12-17 21:20:44 - INFO - 
+2025-12-17 21:20:44 - INFO - ================================================================================
+2025-12-17 21:20:44 - INFO - RESEARCH SESSION COMPLETED
+2025-12-17 21:20:44 - INFO - ================================================================================
+
+
+===============================================
+        RESEARCH SESSION STATISTICS
+===============================================
+
+âœ… SESSION COMPLETED SUCCESSFULLY
+
+EXECUTION METRICS:
+-----------------------------------------------
+Total Agent Steps  : 8
+Search Calls       : 1
+Scrape Attempts    : 6
+Failed Scrapes     : 2
+Summaries Generated: 4
+
+TOKEN USAGE:
+-----------------------------------------------
+Input Tokens       : 13346
+Output Tokens      : 2147
+Total Tokens       : 15493
+
+TIMING INFORMATION:
+-----------------------------------------------
+Start Time         : 2025-12-17 21:20:09
+End Time           : 2025-12-17 21:20:44
+Duration           : 35.06 seconds
+
+FINAL SUMMARY:
+-----------------------------------------------
+FINAL COMPREHENSIVE SUMMARY from 4 sources:
+
+- Real-time deepfake detection system implemented in PyTorch to detect manipulated videos or images using AI to swap faces or modify visual content
+- Uses Python 3.x, PyTorch, OpenCV (cv2), facenet-pytorch, and pytorch-grad-cam, with InceptionResnetV1 architecture pretrained on VGGFace2 dataset
+- Face detection done with Haar Cascade classifier and MTCNN face detector, running detection on each frame of a video
+- Meant for educational and experimental purposes, not for production-grade applications without further fine-tuning and validation
+- Solution integrates with digital communication layers to protect against AI-generated fraud and identity theft, monitoring user behavior, roles, and activities to block social engineering and impersonation attacks
+- Alerts in real-time to deepfake or impersonation attempts across various communication channels, with confidence scores and annotated video evidence
+- Privacy-first design, does not store raw audio or video data without authorization
+- Associate Professor Chinmay Hegde is leading research to combat real-time deepfakes, developing challenges to expose AI-generated content difficult for AI to replicate convincingly
+- Intel developing FakeCatcher AI tool for detecting fake media, now optimized for real-time deepfake detection with enhanced deepfake detection algorithms
+
+===============================================
+Log File Path      : logs/2025/12/17/research_50e34fc3.log
+Session ID         : 50e34fc3
+===============================================
+           RESEARCH SESSION LOG END
+===============================================
